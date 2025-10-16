@@ -1,0 +1,79 @@
+
+.btn {
+  background-color: #2563eb;    
+  color: white;
+  border: none;
+  padding: 0.75rem 1.25rem;
+  font-size: 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 200ms ease, transform 150ms ease; /* transición suave */
+  box-shadow: 0 6px 12px rgba(16,24,40,0.08);
+}
+
+.btn:hover {
+  background-color: #1d4ed8;  
+  transform: translateY(-2px); 
+}
+
+.btn:active {
+  transform: translateY(0);
+  box-shadow: 0 4px 8px rgba(16,24,40,0.06);
+}
+
+.btn:focus-visible {
+  outline: 3px solid rgba(31, 17, 230, 0.24)
+  outline-offset: 3px;
+}
+.btn:hover {
+  background-color: red;
+
+}
+
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f0f0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.boton {
+  display: inline-block;
+  background-color: #2563eb;
+  color: white;
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  transition: background-color 0.3s ease;
+  text-align:above;
+
+}
+
+
+.boton:hover {
+  background-color: #1d4ed8;
+}
+}
+
+
+#mensaje {
+  display: none;
+  margin-top: 20px;
+  background-color: #4caf50;
+  color: white;
+  padding: 15px;
+  border-radius: 8px;
+  width: 250px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Cuando el mensaje es el objetivo (target), se muestra */
+#mensaje:target {
+  display: block;
+  display flex: position;
+}
